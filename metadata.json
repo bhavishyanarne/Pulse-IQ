@@ -1,0 +1,6 @@
+{
+  "name": "Pulse IQ",
+  "description": "Biometric readiness, HRV analytics, and downloadable source code archive.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
